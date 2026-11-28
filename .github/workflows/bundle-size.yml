@@ -59,7 +59,7 @@ jobs:
         uses: CLDMV/.github/.github/workflows/reusable-bundle-size.yml@v4
         with:
             build_command: "npm run build:ci"
-            dist_paths: "dist/**,bin/**" # the published runtime files (package.json `files`)
+            dist_paths: "dist/**.mjs,dist/**.cjs,bin/**.mjs" # the published runtime files (package.json `files`)
             # warning_pct: 5
             # warning_bytes: 500
             # comment_mode: "update"
