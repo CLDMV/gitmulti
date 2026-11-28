@@ -15,7 +15,7 @@
 
 /**
  * CommonJS entry: a thin re-export of the ESM build through Node's synchronous require(esm), not a second bundle. Copied
- * verbatim to dist/index.cjs by tsup.config.mjs. Same exports as the ESM entry.
+ * verbatim to dist/index.cjs by scripts/build.mjs. Same exports as the ESM entry.
  *
  * @module gitmulti
  */
