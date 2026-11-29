@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"commit": "5be2de11b903ee2a0715d247a3daf7d0bf0d79e8",
+	"commit": "2728b1717fa12eb97e86ad7c871c978fa88821fe",
 	"files": {
 		"src/bin/gitmulti.mjs": {},
 		"src/cli.mjs": {
