@@ -82,7 +82,7 @@
 		"@cldmv/configs": "^1.7.0",
 		"@cldmv/fix-headers": "^2.6.4",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.2",
-		"@cldmv/vitest-runner": "^1.11.6",
+		"@cldmv/vitest-runner": "^1.11.7",
 		"@types/node": "^26.6.6",
 		"@vitest/coverage-v8": "^5.1.2",
 		"esbuild": "^0.28.2",
