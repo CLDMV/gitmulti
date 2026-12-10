@@ -6,7 +6,7 @@ Simple Node system to manage multiple Repositories into the same repo
 
 ### Latest: v0.1.3 (December 2026)
 
-- **Dev tooling bump and header restamp** — `@cldmv/fix-headers` 2.6.3, `@cldmv/vitest-runner` 1.11.6, `@cldmv/configs` 1.6.0 and vitest 5.1.2 (all dev dependencies), with every file header restamped. Only comment headers changed in the source, so the `gitmulti` command and the `import` / `require()` API behave exactly as in v0.1.2 ([#91](https://github.com/CLDMV/gitmulti/pull/91), [#93](https://github.com/CLDMV/gitmulti/pull/93)).
+- **Dev tooling bump and header restamp** — `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 1.11.7, `@cldmv/configs` 1.7.0 and vitest 5.1.2 (all dev dependencies), with every file header restamped. Only comment headers changed in the source, so the `gitmulti` command and the `import` / `require()` API behave exactly as in v0.1.2 ([#91](https://github.com/CLDMV/gitmulti/pull/91), [#93](https://github.com/CLDMV/gitmulti/pull/93), [#97](https://github.com/CLDMV/gitmulti/pull/97)).
 - [View full v0.1.3 Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.3.md)
 
 ### Recent Releases
