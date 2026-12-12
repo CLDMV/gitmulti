@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: gitmulti
- *	@Filename: /tests/bin.test.vitest.mjs
+ *	@Filename: tests/bin.test.vitest.mjs
  *	@Date: 2026-11-03T21:55:56-08:00 (1793771756)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-03T21:56:35-08:00 (1793771795)
+ *	@Last modified time: 2026-12-04T20:33:22-08:00 (1796445202)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
