@@ -4,17 +4,17 @@ Simple Node system to manage multiple Repositories into the same repo
 
 ## ✨ What's New
 
-### Latest: v0.1.3 (December 2026)
+### Latest: v0.1.4 (December 2026)
 
-- **Dev tooling bump and header restamp** — `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.1.0, `@cldmv/configs` 1.7.0 and vitest 5.1.2 (all dev dependencies), with every file header restamped. Only comment headers changed in the source, so the `gitmulti` command and the `import` / `require()` API behave exactly as in v0.1.2 ([#91](https://github.com/CLDMV/gitmulti/pull/91), [#93](https://github.com/CLDMV/gitmulti/pull/93), [#97](https://github.com/CLDMV/gitmulti/pull/97), [#101](https://github.com/CLDMV/gitmulti/pull/101)).
-- [View full v0.1.3 Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.3.md)
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#104](https://github.com/CLDMV/gitmulti/pull/104), [#106](https://github.com/CLDMV/gitmulti/pull/106)). Dev dependency only; no runtime code changed.
+- [View full v0.1.4 Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.4.md)
 
 ### Recent Releases
 
+- **v0.1.3** (December 2026) — dev tooling bump and header restamp; no runtime change ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.3.md))
 - **v0.1.2** (November 2026) — `dist/` and `bin/` built one file per module instead of two bundles; no runtime change ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.2.md))
 - **v0.1.1** (November 2026) — Apache-2.0 license, the first published release with the v0.1.0 CLI (the release pipeline fix), and a pre-commit hook ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.1.md))
 - **v0.1.0** (November 2026) — rebuilt as ESM on commander 15 with a working `gitmulti list` CLI and an `import`/`require()` API; needs Node.js 22.12.0 or newer. Never published: it ships with v0.1.1 ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.0.md))
-- **v0.0.12** (October 2026) — `@cldmv/fix-headers` 2.2.0 and `@cldmv/configs` 1.2.4 (dev dependencies only); no header or runtime change ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.0.12.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/gitmulti/tree/master/docs/changelog/) folder.**
 
