@@ -4,17 +4,17 @@ Simple Node system to manage multiple Repositories into the same repo
 
 ## ✨ What's New
 
-### Latest: v0.1.4 (December 2026)
+### Latest: v0.1.5 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#104](https://github.com/CLDMV/gitmulti/pull/104), [#106](https://github.com/CLDMV/gitmulti/pull/106)). Dev dependency only; no runtime code changed.
-- [View full v0.1.4 Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.4.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#108](https://github.com/CLDMV/gitmulti/pull/108), [#110](https://github.com/CLDMV/gitmulti/pull/110), [#111](https://github.com/CLDMV/gitmulti/pull/111), [#112](https://github.com/CLDMV/gitmulti/pull/112), [#113](https://github.com/CLDMV/gitmulti/pull/113)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- [View full v0.1.5 Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.5.md)
 
 ### Recent Releases
 
+- **v0.1.4** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.4.md))
 - **v0.1.3** (December 2026) — dev tooling bump and header restamp; no runtime change ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.3.md))
 - **v0.1.2** (November 2026) — `dist/` and `bin/` built one file per module instead of two bundles; no runtime change ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.2.md))
 - **v0.1.1** (November 2026) — Apache-2.0 license, the first published release with the v0.1.0 CLI (the release pipeline fix), and a pre-commit hook ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.1.md))
-- **v0.1.0** (November 2026) — rebuilt as ESM on commander 15 with a working `gitmulti list` CLI and an `import`/`require()` API; needs Node.js 22.12.0 or newer. Never published: it ships with v0.1.1 ([Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.0.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/gitmulti/tree/master/docs/changelog/) folder.**
 
