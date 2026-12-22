@@ -6,7 +6,7 @@ Simple Node system to manage multiple Repositories into the same repo
 
 ### Latest: v0.1.5 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#108](https://github.com/CLDMV/gitmulti/pull/108), [#110](https://github.com/CLDMV/gitmulti/pull/110), [#111](https://github.com/CLDMV/gitmulti/pull/111), [#112](https://github.com/CLDMV/gitmulti/pull/112), [#113](https://github.com/CLDMV/gitmulti/pull/113)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#108](https://github.com/CLDMV/gitmulti/pull/108), [#110](https://github.com/CLDMV/gitmulti/pull/110), [#111](https://github.com/CLDMV/gitmulti/pull/111), [#112](https://github.com/CLDMV/gitmulti/pull/112), [#113](https://github.com/CLDMV/gitmulti/pull/113), [#115](https://github.com/CLDMV/gitmulti/pull/115)). The pre-commit hook also installs from a git worktree. No runtime code changed.
 - [View full v0.1.5 Changelog](https://github.com/CLDMV/gitmulti/blob/master/docs/changelog/v0/v0.1.5.md)
 
 ### Recent Releases
